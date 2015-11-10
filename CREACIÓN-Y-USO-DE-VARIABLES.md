@@ -1,16 +1,16 @@
-#// declarar variable
+**// declarar variable**
 
 var color;
 
-#// Asignación
+**// Asignación**
 
 color = "blanco";
 
-#// ambos a la vez
+**// ambos a la vez**
 
 var  precio = 3;
 
-#// uso de variables
+**// uso de variables**
 
 var nombre;
 
@@ -22,7 +22,7 @@ document.write(nombre);
 
 document.write("Hola" +  Juan);
 
-#// cálculos con variables
+**// cálculos con variables**
 
 var precio = 50;
 
