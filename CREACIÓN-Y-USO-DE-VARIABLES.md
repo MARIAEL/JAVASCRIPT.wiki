@@ -16,7 +16,7 @@ var nombre;
 
 nombre = "Juan";
 
-document.write(""Hola");
+document.write("Hola");
 
 document.write(nombre);
 
