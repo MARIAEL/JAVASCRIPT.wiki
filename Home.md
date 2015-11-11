@@ -1,1 +1,3 @@
-Welcome to the JAVASCRIPT wiki!
+[CONDICIONES](https://github.com/MARIAEL/JAVASCRIPT/wiki/CONDICIONES) 
+
+
