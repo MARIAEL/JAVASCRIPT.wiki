@@ -1,4 +1,4 @@
-```html  
+```js  
 <!doctype html>
 <html lang="es">
 <head>
@@ -84,3 +84,53 @@ var impuesto = 50*10/100;
 alert("El impuesto es " +  precio + " y el impuesto " + impuesto)
 
 --calcular el total y mostrarlo en pantalla
+
+```html
+
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+	
+	<script>
+
+	var base;
+	var altura;
+	var area;
+	
+	base = 5;
+	altura = 7;
+	area = (base * altura)/2;
+	
+	document.write("El área del triángulo es " + area + "<br>");	
+	
+	var a;
+	var b;
+	var h;
+	
+	a= 4;
+	b= 8;
+	h= Math.sqrt((a*a)+(b*b));
+		
+	document.write("El teorema de pitágoras es " + h+ "<br>");	
+	
+	var pi;
+	var r;
+	var areaCircunferencia;
+	
+	pi=3.1415;
+	r=5;
+	areaCircunferencia= pi*(r*r);
+	document.write("El área de la circunferencia es " + areaCircunferencia );	
+	
+	</script>
+	
+	
+</head>
+<body>
+	
+</body>
+</html>
+
+```
