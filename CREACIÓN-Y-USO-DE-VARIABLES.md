@@ -1,3 +1,24 @@
+```html  
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+	
+	<script>
+	var edad;
+	edad = 32;
+	
+	</script>
+</head>
+<body>
+	
+</body>
+</html>
+
+```
+
+
 **// declarar variable**
 
 var color;
