@@ -33,6 +33,26 @@ var  precio = 3;
 
 **// uso de variables**
 
+Cuando hay varias variables es conveniente declarar primero las variables y luego definirlas.
+```html 
+	<script>
+	
+	//definir variables
+	var edad;
+	var doble;
+	
+	//realizar cálculos
+	doble = edad * 2;
+	edad = 32;
+	
+	
+	alert(edad);
+	document.write("Tu edad es "+ edad);
+	document.write("El doble de tu edad es "+ doble);
+	
+	
+	</script>
+```
 var nombre;
 
 nombre = "Juan";
