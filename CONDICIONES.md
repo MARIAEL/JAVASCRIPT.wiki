@@ -22,7 +22,7 @@ else{
 
 #Uso de if else y else
 
-´´´js
+```js
 
 <script>
 	
