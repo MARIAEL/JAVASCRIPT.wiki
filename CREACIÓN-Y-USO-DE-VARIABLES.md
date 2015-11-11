@@ -55,7 +55,7 @@ Cuando hay varias variables es conveniente declarar primero las variables y lueg
 	
 	alert(edad);
 
-	document.write("Tu edad es "+ edad + " <br>" + "El doble de tu edad es "+ doble);
+document.write("Tu edad es "+ edad + " <br>" + "El doble de tu edad es "+ doble);
 	
 	
 	</script>
