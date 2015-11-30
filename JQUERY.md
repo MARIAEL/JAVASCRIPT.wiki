@@ -35,6 +35,10 @@
 
 ```
 
+![](http://grabilla.com/05b1e-2840256a-3d70-4542-967e-23b03fb3587c.png)
+
+De modo que cuando pulsemos sobre la id parrafo nos mostrará el texto indicado en la función definida en la script que contiene el jquery.  
+
 De este código, hay que recoger el siguiente fragmento para utilizar la librería de **jquery**  
 
 ```html
@@ -53,4 +57,4 @@ De este código, hay que recoger el siguiente fragmento para utilizar la librer�
 		
 	})
 	</script>
-```
+```  
