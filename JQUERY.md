@@ -34,3 +34,23 @@
 </html>
 
 ```
+
+De este código, hay que recoger el siguiente fragmento para utilizar la librería de **jquery**  
+
+```html
+
+<script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+	<script>
+	$(document).ready(function(){
+		$("#parrafo").click(function(){
+			$("#titulo").text("verde");
+			$("p").hide();
+		})
+		
+		$("#titulo").click(function(){
+			$("p").show();
+		})
+		
+	})
+	</script>
+```
