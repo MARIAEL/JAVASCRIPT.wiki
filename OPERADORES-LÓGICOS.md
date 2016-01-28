@@ -70,3 +70,4 @@ var op1 = 2, op2 = 50, op3 = 25, comp;
 comp es true por que op1 es menor que op3, (op1 < op3 es por tanto true)  
 
 [MÁS INFO](http://javascript.espaciolatino.com/lengjs/jsgram/op_log.htm)
+[3WSCHOOLS](http://www.w3schools.com/js/js_operators.asp)
